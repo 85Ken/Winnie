@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating hearts background animation -->
+    <div class="floating-hearts"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <h1 class="logo">💝 Valentine's Day</h1>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#messages" class="nav-link">Messages</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="main-title">Will You Be My Valentine?</h1>
+            <p class="subtitle">Winnie, you mean the world to me</p>
+            <p class="featured-name">A love letter to Winnie 💕</p>
+            <button class="scroll-btn" onclick="smoothScroll('featured')">Discover ↓</button>
+        </div>
+        <div class="animated-heart">❤️</div>
+    </section>
+
+    <!-- Background Music Player -->
+    <div class="music-player">
+        <button class="music-toggle" onclick="toggleMusic()" title="Toggle Background Music">🎵 Music</button>
+        <audio id="backgroundMusic" loop>
+            <source src="assets/music/song.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <!-- Featured Photo Section -->
+    <section id="featured" class="featured-section">
+        <div class="featured-container">
+            <div class="featured-photo-wrapper">
+                <img id="featuredPhoto" src="assets/photos/winnie.jpg" alt="Winnie" class="featured-photo">
+                <div class="featured-overlay">
+                    <h2>My Beautiful Winnie 💕</h2>
+                </div>
+            </div>
+            <div class="featured-text">
+                <h2>Winnie</h2>
+                <p>You are the most beautiful person inside and out. Your smile lights up my world, and your love fills my heart with endless joy. Every moment with you is a treasure I hold dear.</p>
+                <p class="featured-date">With all my love, always 💕</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title">Favourite Moments</h2>
+        <p class="section-subtitle">Cherished memories with my love, Winnie</p>
+        
+        <div class="gallery-container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Photos will be uploaded here -->
+                <div class="photo-placeholder">
+                    <input type="file" id="photoInput" multiple accept="image/*" style="display:none;">
+                    <label for="photoInput" class="upload-btn">
+                        📸 Click to Add Photos
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="upload-section">
+            <p>Upload your favorite photos to create a personalized gallery:</p>
+            <input type="file" id="photoInput2" multiple accept="image/*" class="file-input">
+            <button class="upload-submit-btn" onclick="handleUpload()">Add to Gallery</button>
+        </div>
+    </section>
+
+    <!-- Love Messages Section -->
+    <section id="messages" class="messages-section">
+        <h2 class="section-title">Love Messages</h2>
+        <div class="messages-container">
+            <div class="message-card">
+                <p class="message-text">"Every moment with you is a moment I treasure. You make my heart skip a beat."</p>
+                <p class="message-date">💕</p>
+            </div>
+            <div class="message-card">
+                <p class="message-text">"In a world full of temporary things, you are a constant. Thank you for being my forever."</p>
+                <p class="message-date">💕</p>
+            </div>
+            <div class="message-card">
+                <p class="message-text">"You are my greatest adventure, my sweetest dream, and my reality. I love you."</p>
+                <p class="message-date">💕</p>
+            </div>
+            <div class="message-card">
+                <p class="message-text">"With you, I found my home. You are my love, my life, my everything."</p>
+                <p class="message-date">💕</p>
+            </div>
+            <div class="message-card">
+                <p class="message-text">"Distance can't fade what we have. You're always in my heart."</p>
+                <p class="message-date">💕</p>
+            </div>
+            <div class="message-card">
+                <p class="message-text">"You're the reason I smile every day. Thank you for loving me."</p>
+                <p class="message-date">💕</p>
+            </div>
+        </div>
+        
+        <div class="custom-message-section">
+            <h3>Add Your Own Message</h3>
+            <textarea id="customMessage" placeholder="Write your love message here..."></textarea>
+            <button class="add-message-btn" onclick="addCustomMessage()">Add Message</button>
+        </div>
+    </section>
+
+    <!-- Final Question Section -->
+    <section class="final-section">
+        <div class="final-content">
+            <h2>Winnie, Will You Be My Valentine?</h2>
+            <p class="winnie-message">My heart belongs to you 💕</p>
+            <div class="response-buttons">
+                <button class="yes-btn" onclick="respondYes()">YES! 💕</button>
+                <button class="no-btn" onclick="respondNo()">Not Yet 💭</button>
+            </div>
+            <p id="response-message" class="response-message" style="display:none;"></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Designed with love by Ken 💕</p>
+        <p>Forever yours ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
